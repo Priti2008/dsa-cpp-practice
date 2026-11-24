@@ -1,6 +1,6 @@
 # DSA C++ Practice
 
-Daily DSA practice in C++.
+~Daily DSA practice in C++.
 
 ## Day 1 - Arrays
 
