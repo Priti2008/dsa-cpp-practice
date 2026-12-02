@@ -69,6 +69,7 @@
 | [0011-container-with-most-water](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0485-max-consecutive-ones/) | Easy |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Priti2008/dsa-cpp-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -101,4 +102,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0011-container-with-most-water](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0011-container-with-most-water/) | Medium |
+## Sliding Window
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Priti2008/dsa-cpp-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+## Prefix Sum
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Priti2008/dsa-cpp-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 <!---LeetCode Topics End-->
