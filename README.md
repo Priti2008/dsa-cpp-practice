@@ -69,6 +69,7 @@
 | [0011-container-with-most-water](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0011-container-with-most-water/) | Medium |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
 | [0485-max-consecutive-ones](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0485-max-consecutive-ones/) | Easy |
+| [0704-binary-search](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0704-binary-search/) | Easy |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Priti2008/dsa-cpp-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
@@ -90,6 +91,7 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0033-search-in-rotated-sorted-array](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0033-search-in-rotated-sorted-array/) | Medium |
+| [0704-binary-search](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0704-binary-search/) | Easy |
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
