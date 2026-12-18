@@ -97,6 +97,7 @@
 ## Math
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0002-add-two-numbers/) | Medium |
 | [0009-palindrome-number](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0009-palindrome-number/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -114,4 +115,12 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1423-maximum-points-you-can-obtain-from-cards](https://github.com/Priti2008/dsa-cpp-practice/tree/main/1423-maximum-points-you-can-obtain-from-cards/) | Medium |
+## Linked List
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0002-add-two-numbers/) | Medium |
+## Recursion
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0002-add-two-numbers](https://github.com/Priti2008/dsa-cpp-practice/tree/main/0002-add-two-numbers/) | Medium |
 <!---LeetCode Topics End-->
